@@ -1,0 +1,4 @@
+sample-project/
+.idea/
+*.log
+node_modules/

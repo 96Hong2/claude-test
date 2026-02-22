@@ -1,0 +1,33 @@
+{
+  "name": "ai-test-plugin",
+  "version": "0.1.0",
+  "description": "AI 기반 테스트 자동화 플러그인 - 설계/실행/리포트 올인원",
+  "mcpServers": {
+    "testsprite": {
+      "command": "node",
+      "args": ["./mcp/testsprite-server.js"],
+      "env": { "TESTSPRITE_API_KEY": "${TESTSPRITE_API_KEY}" }
+    },
+    "playwright": {
+      "command": "node",
+      "args": ["./mcp/playwright-server.js"]
+    },
+    "stagehand": {
+      "command": "node",
+      "args": ["./mcp/stagehand-server.js"]
+    }
+  },
+  "commands": [
+    { "name": "test-plan",  "file": "commands/test-plan.md"  },
+    { "name": "test-smoke", "file": "commands/test-smoke.md" },
+    { "name": "test-auto",  "file": "commands/test-auto.md"  },
+    { "name": "test-e2e",   "file": "commands/test-e2e.md"   }
+  ],
+  "skills": [
+    "skills/project-context.md",
+    "skills/test-design.md",
+    "skills/e2e-scenarios.md",
+    "skills/report-format.md",
+    "skills/agent-roles.md"
+  ]
+}

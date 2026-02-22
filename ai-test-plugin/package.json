@@ -1,0 +1,23 @@
+{
+  "name": "@spectra/ai-test-plugin",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "AI 기반 테스트 자동화 플러그인 - 설계/실행/리포트 올인원",
+  "main": "plugin.json",
+  "scripts": {
+    "start:playwright": "node mcp/playwright-server.js",
+    "start:stagehand": "node mcp/stagehand-server.js",
+    "start:testsprite": "node mcp/testsprite-server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest",
+    "@browserbasehq/stagehand": "latest",
+    "@playwright/mcp": "latest",
+    "@modelcontextprotocol/sdk": "latest",
+    "playwright": "latest",
+    "zod": "latest"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
